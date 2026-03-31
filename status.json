@@ -1,0 +1,276 @@
+{
+  "lastUpdated": "2026-03-31T01:27:08.471Z",
+  "totalProviders": 27,
+  "workingProviders": 15,
+  "failedProviders": 12,
+  "uptimePercent": 55.6,
+  "categories": [
+    {
+      "category": "ANIME",
+      "providers": [
+        {
+          "provider": "AnimeKai",
+          "baseUrl": "https://anikai.to",
+          "status": 200,
+          "responseTime": "0.567s",
+          "lastChecked": "2026-03-31T01:26:47.472Z",
+          "category": "ANIME"
+        },
+        {
+          "provider": "AnimePahe",
+          "baseUrl": "https://animepahe.si",
+          "status": 200,
+          "responseTime": "0.574s",
+          "lastChecked": "2026-03-31T01:26:47.470Z",
+          "category": "ANIME"
+        },
+        {
+          "provider": "AnimeSaturn",
+          "baseUrl": "https://www.animesaturn.cx/",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:26:47.477Z",
+          "category": "ANIME",
+          "error": "Request failed with status code 403"
+        },
+        {
+          "provider": "Gogoanime",
+          "baseUrl": "https://gogoanime.by",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:26:47.844Z",
+          "category": "ANIME",
+          "error": "No results returned"
+        },
+        {
+          "provider": "hianime",
+          "baseUrl": "https://hianime.to",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:26:47.464Z",
+          "category": "ANIME",
+          "error": "No results returned"
+        },
+        {
+          "provider": "KickAssAnime",
+          "baseUrl": "https://kickass-anime.ru",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:26:47.476Z",
+          "category": "ANIME",
+          "error": "All domains failed for search"
+        }
+      ]
+    },
+    {
+      "category": "MANGA",
+      "providers": [
+        {
+          "provider": "ComicK",
+          "baseUrl": "https://comick.art",
+          "status": 200,
+          "responseTime": "0.618s",
+          "lastChecked": "2026-03-31T01:26:48.784Z",
+          "category": "MANGA"
+        },
+        {
+          "provider": "MangaDex",
+          "baseUrl": "https://mangadex.org",
+          "status": 200,
+          "responseTime": "5.85s",
+          "lastChecked": "2026-03-31T01:26:48.783Z",
+          "category": "MANGA"
+        },
+        {
+          "provider": "MangaHere",
+          "baseUrl": "http://www.mangahere.cc",
+          "status": 200,
+          "responseTime": "0.171s",
+          "lastChecked": "2026-03-31T01:26:48.785Z",
+          "category": "MANGA"
+        },
+        {
+          "provider": "MangaPill",
+          "baseUrl": "https://mangapill.com",
+          "status": 200,
+          "responseTime": "0.434s",
+          "lastChecked": "2026-03-31T01:26:48.786Z",
+          "category": "MANGA"
+        },
+        {
+          "provider": "WeebCentral",
+          "baseUrl": "https://weebcentral.com",
+          "status": 200,
+          "responseTime": "0.275s",
+          "lastChecked": "2026-03-31T01:26:48.958Z",
+          "category": "MANGA"
+        },
+        {
+          "provider": "AsuraScans",
+          "baseUrl": "https://asuracomic.net",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:26:48.957Z",
+          "category": "MANGA",
+          "error": "undefined is not an object (evaluating 'dom.find(\".flex.items-center.justify-center > a\").attr(\"style\").split')"
+        },
+        {
+          "provider": "MangaReader",
+          "baseUrl": "https://mangareader.to",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:26:48.787Z",
+          "category": "MANGA",
+          "error": "Request failed with status code 502"
+        }
+      ]
+    },
+    {
+      "category": "MOVIES",
+      "providers": [
+        {
+          "provider": "FlixHQ",
+          "baseUrl": "https://flixhq.to",
+          "status": 200,
+          "responseTime": "5.22s",
+          "lastChecked": "2026-03-31T01:26:54.630Z",
+          "category": "MOVIES"
+        },
+        {
+          "provider": "Goku",
+          "baseUrl": "https://goku.sx",
+          "status": 200,
+          "responseTime": "3.97s",
+          "lastChecked": "2026-03-31T01:26:54.631Z",
+          "category": "MOVIES"
+        },
+        {
+          "provider": "HiMovies",
+          "baseUrl": "https://himovies.sx",
+          "status": 200,
+          "responseTime": "0.410s",
+          "lastChecked": "2026-03-31T01:26:54.997Z",
+          "category": "MOVIES"
+        },
+        {
+          "provider": "SFlix",
+          "baseUrl": "https://sflix.to",
+          "status": 200,
+          "responseTime": "0.721s",
+          "lastChecked": "2026-03-31T01:26:54.633Z",
+          "category": "MOVIES"
+        },
+        {
+          "provider": "DramaCool",
+          "baseUrl": "https://dramacool.bg",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:26:54.629Z",
+          "category": "MOVIES",
+          "error": "No results returned"
+        },
+        {
+          "provider": "Fmovies",
+          "baseUrl": "https://ww4.fmovies.co",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:26:54.631Z",
+          "category": "MOVIES",
+          "error": "\"/fmovies-vrf?query=batman&apikey=\" cannot be parsed as a URL."
+        },
+        {
+          "provider": "Smashystream",
+          "baseUrl": "https://embed.smashystream.com",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:26:54.632Z",
+          "category": "MOVIES",
+          "error": "Method not implemented."
+        },
+        {
+          "provider": "Turkish123",
+          "baseUrl": "https://turkish123.ac/",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:26:54.632Z",
+          "category": "MOVIES",
+          "error": "No results returned"
+        }
+      ]
+    },
+    {
+      "category": "BOOKS",
+      "providers": []
+    },
+    {
+      "category": "COMICS",
+      "providers": [
+        {
+          "provider": "GetComics",
+          "baseUrl": "https://getcomics.info/",
+          "status": 200,
+          "responseTime": "7.81s",
+          "lastChecked": "2026-03-31T01:26:59.855Z",
+          "category": "COMICS"
+        }
+      ]
+    },
+    {
+      "category": "LIGHT_NOVELS",
+      "providers": [
+        {
+          "provider": "NovelUpdates",
+          "baseUrl": "https://www.novelupdates.com",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:27:07.662Z",
+          "category": "LIGHT_NOVELS",
+          "error": "No results returned"
+        }
+      ]
+    },
+    {
+      "category": "META",
+      "providers": [
+        {
+          "provider": "Myanimelist",
+          "baseUrl": "https://myanimelist.net/",
+          "status": 200,
+          "responseTime": "0.510s",
+          "lastChecked": "2026-03-31T01:27:07.961Z",
+          "category": "META"
+        },
+        {
+          "provider": "TMDB",
+          "baseUrl": "https://www.themoviedb.org",
+          "status": 200,
+          "responseTime": "0.0915s",
+          "lastChecked": "2026-03-31T01:27:07.963Z",
+          "category": "META"
+        },
+        {
+          "provider": "Anilist",
+          "baseUrl": "https://anilist.co",
+          "status": 500,
+          "responseTime": "N/A",
+          "lastChecked": "2026-03-31T01:27:07.959Z",
+          "category": "META",
+          "error": "null is not an object (evaluating 'data.data.Page')"
+        }
+      ]
+    },
+    {
+      "category": "NEWS",
+      "providers": [
+        {
+          "provider": "Anime News Network",
+          "baseUrl": "https://www.animenewsnetwork.com",
+          "status": 200,
+          "responseTime": "0.000400s",
+          "lastChecked": "2026-03-31T01:27:08.471Z",
+          "category": "NEWS"
+        }
+      ]
+    }
+  ]
+}
